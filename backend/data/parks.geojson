@@ -1,0 +1,3202 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-01T11:18:47Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/10876666",
+      "properties": {
+        "@id": "relation/10876666",
+        "access": "private",
+        "building": "yes",
+        "leisure": "playground",
+        "name": "KU Girls' Hostel",
+        "operator": "Kathmandu University",
+        "surface": "unpaved",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5392999,
+          27.6181589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172106773",
+      "properties": {
+        "@id": "way/172106773",
+        "leisure": "pitch",
+        "name": "KU basketball court",
+        "operator": "Kathmandu University",
+        "sport": "basketball",
+        "surface": "concrete",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5364521,
+          27.6182756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172106824",
+      "properties": {
+        "@id": "way/172106824",
+        "leisure": "pitch",
+        "lit": "no",
+        "name": "KU football Ground",
+        "sport": "soccer",
+        "surface": "ground",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5370081,
+          27.6185959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172107400",
+      "properties": {
+        "@id": "way/172107400",
+        "building": "yes",
+        "building:material": "brick",
+        "leisure": "sports_centre",
+        "name": "KU Social Hall",
+        "opening_hours": "06:00-9:30,16:00-19:30",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5363288,
+          27.6177708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172476882",
+      "properties": {
+        "@id": "way/172476882",
+        "leisure": "pitch",
+        "name": "LMTC Badminton Court",
+        "sport": "badminton",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5412901,
+          27.6202965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/194901589",
+      "properties": {
+        "@id": "way/194901589",
+        "amenity": "fountain",
+        "name": "Ku fountain",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.538544,
+          27.6200987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/209175097",
+      "properties": {
+        "@id": "way/209175097",
+        "leisure": "pitch",
+        "name": "Dhulikhel Stadium",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5605002,
+          27.615398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/219018092",
+      "properties": {
+        "@id": "way/219018092",
+        "leisure": "pitch",
+        "name": "LMTC Volleyball Court",
+        "operator": "LMTC",
+        "sport": "volleyball",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5421455,
+          27.618785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/341480554",
+      "properties": {
+        "@id": "way/341480554",
+        "amenity": "community_centre",
+        "building": "house",
+        "community_centre": "community_hall",
+        "name": "setidevi party palace",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5417456,
+          27.621763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/342213276",
+      "properties": {
+        "@id": "way/342213276",
+        "amenity": "community_centre",
+        "building": "yes",
+        "building:levels": "2",
+        "club": "yes",
+        "community_centre": "village_hall",
+        "name": "setidevi upavokta samiti",
+        "wheelchair": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5415763,
+          27.6218575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/655295799",
+      "properties": {
+        "@id": "way/655295799",
+        "description": "Historically pond that used to used for multiple purposes back when there was no water supply in chochhe tole. Mostly used for home use such as cleaning house hold utensils fetching water to home, now kids for swimming even thou the water is murky.",
+        "intermittent": "no",
+        "name": "Hakan Phuku",
+        "name:new": "Hakan Phuku",
+        "natural": "water",
+        "water": "pond",
+        "wheelchair": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5503481,
+          27.6184601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/810156780",
+      "properties": {
+        "@id": "way/810156780",
+        "name": "Bhimsen pokhari",
+        "natural": "water",
+        "water": "pond",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5559421,
+          27.6170003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/976056540",
+      "properties": {
+        "@id": "way/976056540",
+        "building": "yes",
+        "leisure": "sports_centre",
+        "name": "Bakhundol Futsal",
+        "opening_hours": "su-sa 09:00-18:00",
+        "roof:colour": "blue",
+        "sport": "futsal",
+        "surface": "artificial_turf",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5399757,
+          27.6218261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1319019828",
+      "properties": {
+        "@id": "way/1319019828",
+        "leisure": "park",
+        "name": "krishna mandir",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5412747,
+          27.6216976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1354126434",
+      "properties": {
+        "@id": "way/1354126434",
+        "access": "yes",
+        "garden:type": "community",
+        "landuse": "grass",
+        "leisure": "garden",
+        "name": "Sudhahari Khetan Garden",
+        "operator": "Kathmandu University",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5383748,
+          27.6203786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4476851151",
+      "properties": {
+        "@id": "node/4476851151",
+        "amenity": "community_centre",
+        "name": "Patlekhet Community Center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.59081,
+          27.5840067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6810768439",
+      "properties": {
+        "@id": "node/6810768439",
+        "addr:city": "Dhulikhel Municipality",
+        "addr:postcode": "44600",
+        "addr:street": "KU road",
+        "leisure": "pitch",
+        "name": "KU CRICKET NETS",
+        "opening_hours": "PH,Mo-Su 08:00-18:00+",
+        "operator": "Student",
+        "sport": "cricket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5363078,
+          27.6177582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9372236536",
+      "properties": {
+        "@id": "node/9372236536",
+        "leisure": "sports_centre",
+        "name": "KU Football Court",
+        "sport": "soccer",
+        "surface": "ground"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5370349,
+          27.6187689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9557617018",
+      "properties": {
+        "@id": "node/9557617018",
+        "name": "Dhulikhel Zipline",
+        "tourism": "viewpoint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5751365,
+          27.6249101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9689639313",
+      "properties": {
+        "@id": "node/9689639313",
+        "leisure": "sports_centre",
+        "name": "Royal Bakhundol"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5394448,
+          27.6218358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9849553431",
+      "properties": {
+        "@id": "node/9849553431",
+        "name": "Dhulikhel Viral Stone View Point",
+        "reservation": "no",
+        "tourism": "attraction",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5688936,
+          27.6110175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11197512002",
+      "properties": {
+        "@id": "node/11197512002",
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "बलभद्र कुँवर",
+        "name:en": "Balbhadra Kunwar",
+        "name:ne": "हजार सिंडी"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.56555,
+          27.608895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11201472668",
+      "properties": {
+        "@id": "node/11201472668",
+        "historic": "memorial",
+        "memorial": "statue",
+        "name": "पृथ्वीनारायण शाह",
+        "name:en": "Prithvi Narayan Shah",
+        "name:ne": "पृथ्वीनारायण शाह"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.56795,
+          27.6102651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12813411301",
+      "properties": {
+        "@id": "node/12813411301",
+        "amenity": "community_centre",
+        "community_centre": "community_hall",
+        "name": "Multipurpose Senate Hall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5370429,
+          27.6192674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313844",
+      "properties": {
+        "@id": "node/13061313844",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Panchkhal",
+        "addr:neighbourhood": "Dadelthok",
+        "addr:village": "Khawa",
+        "condition": "dried",
+        "name": "Pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "5",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5899467,
+          27.6258083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313930",
+      "properties": {
+        "@id": "node/13061313930",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Panchkhal",
+        "addr:neighbourhood": "Banse",
+        "addr:village": "36 kilo",
+        "condition": "active",
+        "name": "banseko thulo pato muniko pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "5",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5853553,
+          27.6383582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313931",
+      "properties": {
+        "@id": "node/13061313931",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Panchkhal",
+        "addr:neighbourhood": "Banse",
+        "addr:village": "36 Kilo",
+        "condition": "active",
+        "name": "Daha kuwa",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "5",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5847614,
+          27.6387837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313932",
+      "properties": {
+        "@id": "node/13061313932",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Panchkhal",
+        "addr:neighbourhood": "Banse",
+        "addr:village": "36 Kilo",
+        "condition": "active",
+        "name": "Thulo pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "5",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5852494,
+          27.6382331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313933",
+      "properties": {
+        "@id": "node/13061313933",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Panchkhal",
+        "addr:neighbourhood": "Banse",
+        "addr:village": "36 kilo",
+        "condition": "active",
+        "name": "Kholse pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "5",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5857571,
+          27.6385644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313959",
+      "properties": {
+        "@id": "node/13061313959",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Lotol",
+        "addr:village": "Devitar",
+        "condition": "active",
+        "name": "Lotol pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "1",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5650499,
+          27.666635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313960",
+      "properties": {
+        "@id": "node/13061313960",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "बँगैचा",
+        "addr:village": "बँगैचा",
+        "condition": "active",
+        "name": "bagaicha pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5863,
+          27.6218483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313961",
+      "properties": {
+        "@id": "node/13061313961",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Sitalbasti",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Gadeko pakhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5832618,
+          27.5936245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313962",
+      "properties": {
+        "@id": "node/13061313962",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Sanjiwani Margha",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Sanjiwani margha ma raheko",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.55953,
+          27.6158433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313963",
+      "properties": {
+        "@id": "node/13061313963",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Sanjiwani tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Sanjiwani school ma raheko",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5596667,
+          27.6160917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313964",
+      "properties": {
+        "@id": "node/13061313964",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Itipukhu",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "pokhari",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.54903,
+          27.6189633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313965",
+      "properties": {
+        "@id": "node/13061313965",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Chhapro",
+        "addr:village": "Aarubot",
+        "condition": "active",
+        "name": "Chhaproko pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5966413,
+          27.5902395
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313966",
+      "properties": {
+        "@id": "node/13061313966",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Ku",
+        "addr:village": "Bakhundol",
+        "condition": "dried",
+        "name": "Ku ko pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.53501,
+          27.61764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313967",
+      "properties": {
+        "@id": "node/13061313967",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Ku",
+        "addr:village": "Bakhundol",
+        "condition": "dried",
+        "name": "ku ko kuwa",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.53501,
+          27.6179567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313968",
+      "properties": {
+        "@id": "node/13061313968",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Ratmty",
+        "addr:village": "Bhakundol",
+        "condition": "active",
+        "name": "Parks adikari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5435332,
+          27.6207977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313969",
+      "properties": {
+        "@id": "node/13061313969",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Ratmaty",
+        "addr:village": "Bhakundol",
+        "condition": "active",
+        "name": "Jaya dao",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5433886,
+          27.620792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313970",
+      "properties": {
+        "@id": "node/13061313970",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "dhadaghau kuwa",
+        "addr:village": "pakucha",
+        "condition": "dried",
+        "name": "naga pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5686683,
+          27.6185433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313971",
+      "properties": {
+        "@id": "node/13061313971",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "sarathi hotel",
+        "addr:village": "battidadha",
+        "condition": "dried",
+        "name": "rasayeko pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5681041,
+          27.616095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313972",
+      "properties": {
+        "@id": "node/13061313972",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "chispani pokhari",
+        "addr:village": "chispani",
+        "condition": "dried",
+        "name": "pipal bot pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.569205,
+          27.6165183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313973",
+      "properties": {
+        "@id": "node/13061313973",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Lotol",
+        "addr:village": "Devitar",
+        "condition": "active",
+        "name": "Lapsibot pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "1",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5688851,
+          27.6646505
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313974",
+      "properties": {
+        "@id": "node/13061313974",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Lotol",
+        "addr:village": "Devitar",
+        "condition": "active",
+        "name": "Chhage pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "1",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5707626,
+          27.657862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313975",
+      "properties": {
+        "@id": "node/13061313975",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Lotol",
+        "addr:village": "Devitar",
+        "condition": "active",
+        "name": "Syanbo pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "1",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.569661,
+          27.6626569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313976",
+      "properties": {
+        "@id": "node/13061313976",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Sanjiwani tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Sanjiwani ma raheko",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5579733,
+          27.6164433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313977",
+      "properties": {
+        "@id": "node/13061313977",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Adda tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Adda ma rakheko kuwa",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.562825,
+          27.6154217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313978",
+      "properties": {
+        "@id": "node/13061313978",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Adda bazar",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Kamar pokhari",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.562965,
+          27.61609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313979",
+      "properties": {
+        "@id": "node/13061313979",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Kukhukhutchha",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Kukhukutchha",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5561417,
+          27.6149417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313980",
+      "properties": {
+        "@id": "node/13061313980",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Nagarpaalika area",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Kukhakhutchha",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5562083,
+          27.61532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313981",
+      "properties": {
+        "@id": "node/13061313981",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Dirt-tole",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Dirt temple nira raheko",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5556583,
+          27.613465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313982",
+      "properties": {
+        "@id": "node/13061313982",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Bhimsen tole",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Bhimsen tole ma raheko dhunge dara ra pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5558633,
+          27.6170783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313983",
+      "properties": {
+        "@id": "node/13061313983",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "O tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Party palace nira",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5525133,
+          27.6188833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313984",
+      "properties": {
+        "@id": "node/13061313984",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "O tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Ghinaju basti ma rakheko dharaflowers",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.553005,
+          27.6180667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313985",
+      "properties": {
+        "@id": "node/13061313985",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "O tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Harisiddi school ma rakheko dara",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5532467,
+          27.6185217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313986",
+      "properties": {
+        "@id": "node/13061313986",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "O tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "party palce side ko pokhare",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5527483,
+          27.6186567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313987",
+      "properties": {
+        "@id": "node/13061313987",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Maka gali",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Gihini Mahila Udhog",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.552645,
+          27.6191583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313988",
+      "properties": {
+        "@id": "node/13061313988",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Maka gali",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Maka gali bitra raheko dara",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5525917,
+          27.6189283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313989",
+      "properties": {
+        "@id": "node/13061313989",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Gali Maka-Tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Gali Maka ma Raheko",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5526017,
+          27.6189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313990",
+      "properties": {
+        "@id": "node/13061313990",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Laligurash tole",
+        "addr:village": "Budol",
+        "condition": "dried",
+        "name": "Khola xeuko pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5331167,
+          27.6201567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313991",
+      "properties": {
+        "@id": "node/13061313991",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Lotol",
+        "addr:village": "Devitar",
+        "condition": "active",
+        "name": "Diplikhet pokhari 2",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "1",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5609213,
+          27.6747909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313992",
+      "properties": {
+        "@id": "node/13061313992",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Lotol",
+        "addr:village": "Devitar",
+        "condition": "active",
+        "name": "Lamtol pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "1",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5642127,
+          27.666669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313993",
+      "properties": {
+        "@id": "node/13061313993",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Lotol",
+        "addr:village": "Devitar",
+        "condition": "active",
+        "name": "Diply khet pokhari 1",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "1",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5612047,
+          27.6749102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313994",
+      "properties": {
+        "@id": "node/13061313994",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Futsal",
+        "addr:village": "Bakundol",
+        "condition": "active",
+        "name": "Maur karti ko bari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.53489,
+          27.6205267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313995",
+      "properties": {
+        "@id": "node/13061313995",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Khatri gaun",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6053881,
+          27.5948584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313996",
+      "properties": {
+        "@id": "node/13061313996",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "khatri gau pipalbot",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Pipalpokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.605067,
+          27.5952418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313997",
+      "properties": {
+        "@id": "node/13061313997",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Regmitole",
+        "addr:village": "Dadagaun",
+        "condition": "dried",
+        "name": "patal pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6042919,
+          27.5935316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313998",
+      "properties": {
+        "@id": "node/13061313998",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Regmitol",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Regmitole pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6064314,
+          27.5933271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061313999",
+      "properties": {
+        "@id": "node/13061313999",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "धानचरे",
+        "addr:village": "बडालगाउँ",
+        "condition": "active",
+        "name": "धानचरे पोखरी",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5831383,
+          27.6199717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314000",
+      "properties": {
+        "@id": "node/13061314000",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "घरथुम्को",
+        "addr:village": "बडालगाउँ",
+        "condition": "dried",
+        "name": "थुम्का पोखरी",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5904,
+          27.6203733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314001",
+      "properties": {
+        "@id": "node/13061314001",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Piple",
+        "addr:village": "Piple",
+        "condition": "dried",
+        "name": "Aakash ko pakhako pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "12",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.58215,
+          27.581825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314002",
+      "properties": {
+        "@id": "node/13061314002",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Gautam tol",
+        "addr:village": "Thulitar",
+        "condition": "dried",
+        "name": "Thulitarko phokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "9",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6081288,
+          27.6121492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314003",
+      "properties": {
+        "@id": "node/13061314003",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Salle pani mijar tol",
+        "addr:village": "Patlekhet",
+        "condition": "active",
+        "name": "Mijar tolko pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "9",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5971033,
+          27.6062925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314004",
+      "properties": {
+        "@id": "node/13061314004",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Suwal tole 1",
+        "addr:village": "dhulikhel",
+        "condition": "dried",
+        "name": "Suwal pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.545135,
+          27.6137667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314005",
+      "properties": {
+        "@id": "node/13061314005",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "osemaa",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Depye ya aal",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.54997,
+          27.6155667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314006",
+      "properties": {
+        "@id": "node/13061314006",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Suwal",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Suwal garko pokhari",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5432767,
+          27.6117783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314007",
+      "properties": {
+        "@id": "node/13061314007",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Suwal",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Suwal gau ko aal",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5418667,
+          27.611105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314008",
+      "properties": {
+        "@id": "node/13061314008",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Ratamatey",
+        "addr:village": "Bakhundol",
+        "condition": "dried",
+        "name": "Pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.54216,
+          27.62297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314009",
+      "properties": {
+        "@id": "node/13061314009",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "O tole",
+        "addr:village": "Di tole",
+        "condition": "dried",
+        "name": "gamesthan nera ko pokhari",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.55268,
+          27.6183933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314010",
+      "properties": {
+        "@id": "node/13061314010",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Di tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "naryanthan nero ko pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5522467,
+          27.61831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314011",
+      "properties": {
+        "@id": "node/13061314011",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Badhapark",
+        "addr:village": "Bakundol",
+        "condition": "dried",
+        "name": "Division office pond",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.541475,
+          27.62175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314012",
+      "properties": {
+        "@id": "node/13061314012",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Hapital chowk",
+        "addr:village": "Jaran dada",
+        "condition": "dried",
+        "name": "Ietipukhu",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5491,
+          27.61863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314013",
+      "properties": {
+        "@id": "node/13061314013",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "तेर्से थुम्का",
+        "addr:village": "बडालगाउँ",
+        "condition": "dried",
+        "name": "तेर्से पोखरी",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.57948,
+          27.6179133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314014",
+      "properties": {
+        "@id": "node/13061314014",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "मानेगोठ",
+        "addr:village": "भट्टिडाँडा",
+        "condition": "active",
+        "name": "मानेगोठ पोखरी",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5706017,
+          27.6093617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314015",
+      "properties": {
+        "@id": "node/13061314015",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Panditthok",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Paditthok pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5977075,
+          27.5883576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314016",
+      "properties": {
+        "@id": "node/13061314016",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Khadgi tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Hakang pukhu thal",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.550175,
+          27.6184283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314017",
+      "properties": {
+        "@id": "node/13061314017",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "khadgi tole",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Hakang puku",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5503067,
+          27.6184867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314018",
+      "properties": {
+        "@id": "node/13061314018",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Baha tol",
+        "addr:village": "Dhulikhel 5 shreekhandapur",
+        "condition": "dried",
+        "name": "Bahatol pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "5",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5354467,
+          27.6154186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314019",
+      "properties": {
+        "@id": "node/13061314019",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "सिमपोखरी",
+        "addr:village": "कामपानी",
+        "condition": "active",
+        "name": "सिमपोखरी",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5776883,
+          27.6142033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314020",
+      "properties": {
+        "@id": "node/13061314020",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Hospital dental",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "hospital ko daldalrukh",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5487383,
+          27.615855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314021",
+      "properties": {
+        "@id": "node/13061314021",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "बडालगाउँ",
+        "addr:village": "बडालगाउँ",
+        "condition": "dried",
+        "name": "चोयाकोबोट पोखरी",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.584685,
+          27.615555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314022",
+      "properties": {
+        "@id": "node/13061314022",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "बडालगाउँ",
+        "addr:village": "बडालगाउँ",
+        "condition": "dried",
+        "name": "देउराली पोखरी",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.586465,
+          27.614515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314023",
+      "properties": {
+        "@id": "node/13061314023",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "धोक्रे",
+        "addr:village": "बडालगाउँ",
+        "condition": "dried",
+        "name": "जोरबाटा पोखरी",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.586935,
+          27.6137633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314024",
+      "properties": {
+        "@id": "node/13061314024",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Bhimsen Tole",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Nawaranga bhimsen kuwa",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5571267,
+          27.616675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314025",
+      "properties": {
+        "@id": "node/13061314025",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Laligruash tole",
+        "addr:village": "Bakhundol",
+        "condition": "dried",
+        "name": "Dashey daiko pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5360317,
+          27.619145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314026",
+      "properties": {
+        "@id": "node/13061314026",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Adhikari tole",
+        "addr:village": "Khadpu",
+        "condition": "dried",
+        "name": "Khadpuko pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5346017,
+          27.6164617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314027",
+      "properties": {
+        "@id": "node/13061314027",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Chisapani",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Chisapani pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5753332,
+          27.5862296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314028",
+      "properties": {
+        "@id": "node/13061314028",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Hatigauda",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Hatigauda pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5856601,
+          27.5865206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314029",
+      "properties": {
+        "@id": "node/13061314029",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Deurali",
+        "addr:village": "Dhulekhel",
+        "condition": "dried",
+        "name": "Deurali Pokhari",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.587051,
+          27.5909998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314030",
+      "properties": {
+        "@id": "node/13061314030",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Baniya chhap",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Dgunga muniko kuwa",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5903618,
+          27.5880898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314031",
+      "properties": {
+        "@id": "node/13061314031",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Baniya chhap",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Khurpani bot muniko kuwa.",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5903723,
+          27.5877227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314032",
+      "properties": {
+        "@id": "node/13061314032",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Baniya chhap",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Baniya chap ko kuwa",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5905229,
+          27.5876769
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314033",
+      "properties": {
+        "@id": "node/13061314033",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "sim khet",
+        "addr:village": "pakucha",
+        "condition": "active",
+        "name": "sim khet",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.565045,
+          27.6198983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314034",
+      "properties": {
+        "@id": "node/13061314034",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Bajgai dada",
+        "addr:village": "Milanchok",
+        "condition": "dried",
+        "name": "Muraliko pokari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "9",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5692809,
+          27.6047976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314035",
+      "properties": {
+        "@id": "node/13061314035",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Arniko",
+        "addr:village": "Xapgau",
+        "condition": "active",
+        "name": "Araniko tal",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.548125,
+          27.6237283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314036",
+      "properties": {
+        "@id": "node/13061314036",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Aacharya",
+        "addr:village": "Batase",
+        "condition": "dried",
+        "name": "Bhadari",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "10",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5540751,
+          27.5922219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314037",
+      "properties": {
+        "@id": "node/13061314037",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "सिकरकटेरी",
+        "addr:village": "बडालगाउँ",
+        "condition": "dried",
+        "name": "भैसिपाइले पोखरी",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.589325,
+          27.614175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314038",
+      "properties": {
+        "@id": "node/13061314038",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "भाटापोखरी",
+        "addr:village": "बडालगाउँ",
+        "condition": "active",
+        "name": "बयलकुटी खेत",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5905067,
+          27.6138317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314039",
+      "properties": {
+        "@id": "node/13061314039",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "lamsal dada",
+        "addr:village": "Panitanki",
+        "condition": "dried",
+        "name": "Mahadev pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "9",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5667033,
+          27.6039517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314040",
+      "properties": {
+        "@id": "node/13061314040",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Panitanki",
+        "addr:village": "Kavre",
+        "condition": "dried",
+        "name": "Pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "9",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5671833,
+          27.6019333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314041",
+      "properties": {
+        "@id": "node/13061314041",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Kavre vanjayang",
+        "addr:village": "Kavre",
+        "condition": "dried",
+        "name": "Kavre vanjayang Pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "9",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5757754,
+          27.5987479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314042",
+      "properties": {
+        "@id": "node/13061314042",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "भाटापोखरी",
+        "addr:village": "बडालगाउँ",
+        "condition": "dried",
+        "name": "सातढोबाटो पोखरी",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.59219,
+          27.612205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314043",
+      "properties": {
+        "@id": "node/13061314043",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Nastol",
+        "addr:village": "Dhulikhel 5 shreekhandapur",
+        "condition": "dried",
+        "name": "Pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "5",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.534543,
+          27.6165342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314044",
+      "properties": {
+        "@id": "node/13061314044",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Bansghari",
+        "addr:village": "Bansghari",
+        "condition": "active",
+        "name": "Pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5480733,
+          27.6248517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314045",
+      "properties": {
+        "@id": "node/13061314045",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Chhapgaun",
+        "addr:village": "Chhapgaun",
+        "condition": "dried",
+        "name": "Pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5492367,
+          27.6230133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314046",
+      "properties": {
+        "@id": "node/13061314046",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Chhapgau",
+        "addr:village": "Chhapgau",
+        "condition": "active",
+        "name": "Sano pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.549775,
+          27.6230933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314047",
+      "properties": {
+        "@id": "node/13061314047",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Chhapgau",
+        "addr:village": "Chaapgaun",
+        "condition": "active",
+        "name": "Khetko pokhari",
+        "ownership": "private",
+        "source": "ICIMOD",
+        "ward": "4",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.54958,
+          27.6235217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314048",
+      "properties": {
+        "@id": "node/13061314048",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Simla chaur",
+        "addr:village": "Batase",
+        "condition": "dried",
+        "name": "Simla",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "10",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5458158,
+          27.597087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314049",
+      "properties": {
+        "@id": "node/13061314049",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "saraswoti bajar",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Khicha pukhu",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5543013,
+          27.6166759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314050",
+      "properties": {
+        "@id": "node/13061314050",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "O",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Bejing plan ko mathi ko pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5510883,
+          27.6153717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314051",
+      "properties": {
+        "@id": "node/13061314051",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "O tole",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Pale pukhu",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5544833,
+          27.6172667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314052",
+      "properties": {
+        "@id": "node/13061314052",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "O-tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Sidhha Pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5523383,
+          27.6189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314053",
+      "properties": {
+        "@id": "node/13061314053",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Simla dada",
+        "addr:village": "Batase",
+        "condition": "active",
+        "name": "Simla pokhari",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "10",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5445385,
+          27.5972135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314054",
+      "properties": {
+        "@id": "node/13061314054",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Dutole",
+        "addr:village": "Dhulikhel",
+        "condition": "active",
+        "name": "Siddapokhari",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.552265,
+          27.61878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314055",
+      "properties": {
+        "@id": "node/13061314055",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Dutole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Baa pukhu",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5509983,
+          27.6185033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314056",
+      "properties": {
+        "@id": "node/13061314056",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "thatithok",
+        "addr:village": "Patlekhet",
+        "condition": "dried",
+        "name": "Aaitepakha pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5900964,
+          27.5861273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314057",
+      "properties": {
+        "@id": "node/13061314057",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Ghatkhola",
+        "addr:village": "Khari tol",
+        "condition": "active",
+        "name": "Ghat khola pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "9",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5723728,
+          27.6018803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314058",
+      "properties": {
+        "@id": "node/13061314058",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Devisthan",
+        "addr:village": "Devisthan",
+        "condition": "dried",
+        "name": "Devistan pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "9",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5684117,
+          27.6086967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314060",
+      "properties": {
+        "@id": "node/13061314060",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Ghungana gau",
+        "addr:village": "Dhulikhal",
+        "condition": "dried",
+        "name": "Thageko padhero",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6102145,
+          27.5986243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314061",
+      "properties": {
+        "@id": "node/13061314061",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Gautam tol",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Pokhari",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6092989,
+          27.5998424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314062",
+      "properties": {
+        "@id": "node/13061314062",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Itole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "Rang naam puku",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "7",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5515139,
+          27.6174779
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314063",
+      "properties": {
+        "@id": "node/13061314063",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Chochhe",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "२Num thaal",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5507133,
+          27.6183917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314064",
+      "properties": {
+        "@id": "node/13061314064",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Chochhe tole",
+        "addr:village": "Dhulikhel",
+        "condition": "dried",
+        "name": "1No thaldubo",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "6",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.55084,
+          27.61851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314065",
+      "properties": {
+        "@id": "node/13061314065",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "hulitar kuwa",
+        "addr:village": "Patlekhet",
+        "condition": "active",
+        "name": "thulitar kuwa",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "11",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5570374,
+          27.6156151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314066",
+      "properties": {
+        "@id": "node/13061314066",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Bajgain tol",
+        "addr:village": "Milanchok",
+        "condition": "dried",
+        "name": "Bajgain tol ko Pokhari",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "9",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.568544,
+          27.6031744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314067",
+      "properties": {
+        "@id": "node/13061314067",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "भाटापोखरी",
+        "addr:village": "बडालगाउँ",
+        "condition": "dried",
+        "name": "भाटापोखरी",
+        "ownership": "public",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.589915,
+          27.6119417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13061314068",
+      "properties": {
+        "@id": "node/13061314068",
+        "addr:district": "Kavrepalanchowk",
+        "addr:municipality": "Dhulikhel",
+        "addr:neighbourhood": "Dhokre",
+        "addr:village": "Badalgaun",
+        "condition": "dried",
+        "name": "पिपल डाडाँ पोखरी",
+        "ownership": "community",
+        "source": "ICIMOD",
+        "ward": "8",
+        "water": "pond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5883667,
+          27.6126583
+        ]
+      }
+    }
+  ]
+}

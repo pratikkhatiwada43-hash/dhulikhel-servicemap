@@ -1,0 +1,464 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-01T11:15:42Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/12392204",
+      "properties": {
+        "@id": "relation/12392204",
+        "government": "cadaster",
+        "name": "Government Survey Offices in Nepal",
+        "office": "government",
+        "type": "office",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.1269893,
+          28.1511856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172476691",
+      "properties": {
+        "@id": "way/172476691",
+        "addr:city": "Dhulikhel",
+        "addr:district": "Kabhrepalanchok",
+        "addr:province": "3",
+        "building": "house",
+        "name": "Dhulikhel Municipality Office",
+        "office": "government",
+        "website": "https://www.dhulikhelmun.gov.np/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5569921,
+          27.6154186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/209175166",
+      "properties": {
+        "@id": "way/209175166",
+        "amenity": "police",
+        "name": "Dhulikhel Police Station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5594085,
+          27.6147308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/258727184",
+      "properties": {
+        "@id": "way/258727184",
+        "government": "education",
+        "name": "भूमि व्यवस्थापन प्रशिक्षण केन्द्र",
+        "name:en": "Land Mangement Training Centre",
+        "name:ne": "भूमि व्यवस्थापन प्रशिक्षण केन्द्र",
+        "office": "government",
+        "opening_hours": "Su-Th 10:30-17:00; Fr 10:30-15:00; Sa off",
+        "website": "https://www.lmtc.gov.np/",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5419713,
+          27.6192871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/341480628",
+      "properties": {
+        "@id": "way/341480628",
+        "addr:city": "Dhulikhel Municipality",
+        "addr:street": "KU Road street no 42",
+        "building": "house",
+        "government": "office",
+        "name": "bhawan division kaeyalaya",
+        "office": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5418198,
+          27.6214731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/342213258",
+      "properties": {
+        "@id": "way/342213258",
+        "addr:city": "Dhulikhel Municipality",
+        "addr:street": "street no 42",
+        "building": "house",
+        "government": "yes",
+        "name": "bhawan division karyalaya",
+        "office": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5420412,
+          27.6215327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1125552952",
+      "properties": {
+        "@id": "way/1125552952",
+        "alt_name": "Napi Karyalaya Dhulikhel",
+        "building": "office",
+        "government": "cadaster",
+        "name": "नापी कार्यालय घुलिखेल",
+        "name:en": "Survey Office Dhulikhel",
+        "office": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5578977,
+          27.6158421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4465022391",
+      "properties": {
+        "@id": "node/4465022391",
+        "addr:street": "Dhulikhel Sindhuli Bhittamod Highway",
+        "name:en": "V.D.C office, Dhulikhel Municipality",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5764575,
+          27.6001049
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4465022892",
+      "properties": {
+        "@id": "node/4465022892",
+        "name:en": "Temporary Police Sub Station, Nepal Police",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5763644,
+          27.5999805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4465023489",
+      "properties": {
+        "@id": "node/4465023489",
+        "addr:street": "Dhulikhel Sindhuli Bhittamod Highway",
+        "name:en": "General Health Post",
+        "office": "government",
+        "opening_hours": "Su-Fr; Sa 21:00-04:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5764186,
+          27.6001054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4806932822",
+      "properties": {
+        "@id": "node/4806932822",
+        "name:en": "Health center",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5637014,
+          27.6149355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4839552423",
+      "properties": {
+        "@id": "node/4839552423",
+        "name:en": "Dhulikhel Malpot Office",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5604855,
+          27.6144888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4950118821",
+      "properties": {
+        "@id": "node/4950118821",
+        "addr:street": "Dhulikhel Sindhuli Bhittamod Highway",
+        "name:en": "Educational training center",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5488042,
+          27.6124067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5139568122",
+      "properties": {
+        "@id": "node/5139568122",
+        "addr:street": "Devisthan Road",
+        "name:en": "District Forest Office, Dhulikhel",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5636683,
+          27.6141308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5227667021",
+      "properties": {
+        "@id": "node/5227667021",
+        "name:en": "Dhulikhel Municipility Offce",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5569124,
+          27.6153183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5227707221",
+      "properties": {
+        "@id": "node/5227707221",
+        "name:en": "C.D.O Kavrepalnchok Office",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5570773,
+          27.6159357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5227811722",
+      "properties": {
+        "@id": "node/5227811722",
+        "name:en": "Survey Office Kavre",
+        "office": "government",
+        "opening_hours": "Su-Fr 09:00-18:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5584305,
+          27.6162177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5227855724",
+      "properties": {
+        "@id": "node/5227855724",
+        "amenity": "courthouse",
+        "name:en": "कर्व्रे जिल्ला अदालत",
+        "phone": "011490221"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5604033,
+          27.6144685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5227870825",
+      "properties": {
+        "@id": "node/5227870825",
+        "addr:housenumber": "207",
+        "addr:postcode": "45200",
+        "addr:street": "Devisthan Road",
+        "name:en": "Nepal Government Employees Org.",
+        "office": "government",
+        "opening_hours": "Su-Fr 10:00-17:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.55616,
+          27.6171742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5227872321",
+      "properties": {
+        "@id": "node/5227872321",
+        "addr:housenumber": "295;281",
+        "addr:postcode": "45200",
+        "addr:street": "Devisthan Road",
+        "fixme": "conflicting opening_hours",
+        "internet_access": "wlan",
+        "name:en": "District Election Office;Suraj Photo Shop",
+        "office": "government",
+        "opening_hours": "Mo-Su 10:00-17:00;Mo-Su 09:00-18:00",
+        "shop": "photo"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5569786,
+          27.6167165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5228059323",
+      "properties": {
+        "@id": "node/5228059323",
+        "name:en": "Khanepani sansthan",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5566622,
+          27.6156444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5684388821",
+      "properties": {
+        "@id": "node/5684388821",
+        "addr:street": "Dhulikhel Sindhuli Bhittamod Highway",
+        "name:en": "Dhulikhel 9, Ward Office",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5763355,
+          27.6001276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9577147317",
+      "properties": {
+        "@id": "node/9577147317",
+        "amenity": "courthouse",
+        "name:en": "Meeting hall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5397273,
+          27.6184484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11909249869",
+      "properties": {
+        "@id": "node/11909249869",
+        "name:en": "Groundwater Resources and Irrigation Development Division, Bansghari, Dhulikhel",
+        "office": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5454824,
+          27.6238161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11909249971",
+      "properties": {
+        "@id": "node/11909249971",
+        "addr:street": "Basghari",
+        "name": "Groundwater Resources and Irrigation Development Division, Bansghari, Dhulikhel",
+        "name:en": "Groundwater Resources and Irrigation Development Division Office, Bansghari, Dhulikhel",
+        "office": "government",
+        "opening_hours": "Sa-Th 10:00-17:00",
+        "phone": "011-490961",
+        "tourism": "information"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5454581,
+          27.6238209
+        ]
+      }
+    }
+  ]
+}

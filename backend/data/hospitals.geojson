@@ -1,0 +1,173 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-01T09:42:59Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/230055223",
+      "properties": {
+        "@id": "way/230055223",
+        "amenity": "hospital",
+        "check_date": "2023-10-23",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "internet_access": "wlan",
+        "name": "Dhulikhel Hospital",
+        "name:ne": "धुलिखेल हस्पिटल",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5478246,
+          27.6167309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/230055228",
+      "properties": {
+        "@id": "way/230055228",
+        "amenity": "hospital",
+        "building": "yes",
+        "check_date": "2023-10-23",
+        "emergency": "yes",
+        "name": "Pediatrics and Gyn/Obs",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5477276,
+          27.6162511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1042978351",
+      "properties": {
+        "@id": "way/1042978351",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "name": "Dhulikhel Clinic Center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5413384,
+          27.6244757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4537064591",
+      "properties": {
+        "@id": "node/4537064591",
+        "amenity": "dentist",
+        "name:en": "KU Hospital Department of Dentistry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5473797,
+          27.6155542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9597204692",
+      "properties": {
+        "@id": "node/9597204692",
+        "amenity": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5414461,
+          27.624109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9692969825",
+      "properties": {
+        "@id": "node/9692969825",
+        "amenity": "pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5412915,
+          27.6233425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11285173476",
+      "properties": {
+        "@id": "node/11285173476",
+        "amenity": "pharmacy",
+        "check_date": "2023-10-24",
+        "drive_through": "no",
+        "healthcare": "pharmacy",
+        "name": "R.K Pharmacy",
+        "name:ne": "रत्न काजी फार्मेसी",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5483886,
+          27.6173557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11285173477",
+      "properties": {
+        "@id": "node/11285173477",
+        "amenity": "pharmacy",
+        "check_date": "2023-10-24",
+        "healthcare": "pharmacy",
+        "name": "Achutan Pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5485166,
+          27.6171995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11285182570",
+      "properties": {
+        "@id": "node/11285182570",
+        "addr:street": "Dulikhel Hospital Road",
+        "amenity": "pharmacy",
+        "name:en": "Balaram Pharmacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5483346,
+          27.6173311
+        ]
+      }
+    }
+  ]
+}

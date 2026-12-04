@@ -1,0 +1,1285 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-01T09:44:05Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/172106984",
+      "properties": {
+        "@id": "way/172106984",
+        "amenity": "college",
+        "building": "school",
+        "building:material": "brick",
+        "name": "Pharmacy block",
+        "operator": "Kathmandu University",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.538043,
+          27.6188957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/172107221",
+      "properties": {
+        "@id": "way/172107221",
+        "amenity": "college",
+        "building": "school",
+        "building:material": "brick",
+        "name": "Civil Engineering",
+        "operator": "Kathmandu University",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.538011,
+          27.6193415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/194900836",
+      "properties": {
+        "@id": "way/194900836",
+        "addr:hamlet": "Dhulikhel-7",
+        "addr:housenumber": "08",
+        "addr:street": "KU road",
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "6",
+        "name": "Inge Johanshon Engineering Block",
+        "operator": "Kathmandu University",
+        "operator:type": "community",
+        "religion": "all",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.539335,
+          27.6196931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/194900838",
+      "properties": {
+        "@id": "way/194900838",
+        "addr:hamlet": "Dhulikhel-7",
+        "amenity": "school",
+        "building": "yes",
+        "check_date": "2025-01-08",
+        "name": "UMN Science Block",
+        "operator": "Kathmandu University",
+        "operator:type": "community",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5393304,
+          27.6189208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/200135027",
+      "properties": {
+        "@id": "way/200135027",
+        "amenity": "university",
+        "barrier": "wall",
+        "material": "brick",
+        "name": "काठमाडौँ बिश्वबिद्यालय",
+        "name:en": "Kathmandu University",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5374753,
+          27.6186799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/253152733",
+      "properties": {
+        "@id": "way/253152733",
+        "addr:hamlet": "Addabazar-2",
+        "amenity": "school",
+        "name": "Sanjiwani Higher Secondary School",
+        "operator": "GoN",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5577411,
+          27.6169632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/343067969",
+      "properties": {
+        "@id": "way/343067969",
+        "amenity": "school",
+        "building": "yes",
+        "name": "Mandala Devi Primary School",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5469011,
+          27.6351117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/343258435",
+      "properties": {
+        "@id": "way/343258435",
+        "addr:hamlet": "Chaukot-1",
+        "amenity": "school",
+        "boundary": "KU Land",
+        "name": "Kathmandu University School of Medical Sciences",
+        "operator:type": "community",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5461729,
+          27.608057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/344798723",
+      "properties": {
+        "@id": "way/344798723",
+        "addr:hamlet": "Setidhunga-5",
+        "amenity": "school",
+        "name": "Devitar Ni Ma V",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5528422,
+          27.6774305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/510689160",
+      "properties": {
+        "@id": "way/510689160",
+        "addr:hamlet": "Chalnedhunga-11",
+        "amenity": "school",
+        "name": "Shree Gosaikunda Primary School",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5424101,
+          27.6300032
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/511454893",
+      "properties": {
+        "@id": "way/511454893",
+        "addr:hamlet": "Miyinchap-2",
+        "amenity": "school",
+        "name": "Golma Devi Ni Ma V",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5530954,
+          27.6579116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/511455604",
+      "properties": {
+        "@id": "way/511455604",
+        "addr:hamlet": "Lama Tole-7",
+        "amenity": "school",
+        "name": "Shree Devisthan Ni Ma V",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5642174,
+          27.6634472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/512492293",
+      "properties": {
+        "@id": "way/512492293",
+        "addr:hamlet": "Kalchhebesi-8",
+        "amenity": "school",
+        "name": "Thakur Lower Secondary School",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6149039,
+          27.612087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/512495993",
+      "properties": {
+        "@id": "way/512495993",
+        "addr:hamlet": "Thamigaun-4",
+        "amenity": "school",
+        "name": "Shantipur Primary School",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6109885,
+          27.5976709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/512726524",
+      "properties": {
+        "@id": "way/512726524",
+        "addr:hamlet": "Koiralatole-4",
+        "amenity": "school",
+        "name": "Shree Prabhat Primary School",
+        "operator:type": "government",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5601189,
+          27.6453792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/962541491",
+      "properties": {
+        "@id": "way/962541491",
+        "alt_name:en": "Kathmandu University South Land",
+        "amenity": "university",
+        "name": "Kathmandu University",
+        "website": "https://ku.edu.np",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5373635,
+          27.6165079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/962560370",
+      "properties": {
+        "@id": "way/962560370",
+        "amenity": "university",
+        "boundary": "KU Land",
+        "name": "Kathmandu University International Center",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5539487,
+          27.6205936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/962575403",
+      "properties": {
+        "@id": "way/962575403",
+        "amenity": "university",
+        "name": "Kathmandu University",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5360352,
+          27.6200466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1042614585",
+      "properties": {
+        "@id": "way/1042614585",
+        "amenity": "school",
+        "name": "shree shrikhandapur primary school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5347828,
+          27.6161164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1354125111",
+      "properties": {
+        "@id": "way/1354125111",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5351311,
+          27.6134613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2048106035",
+      "properties": {
+        "@id": "node/2048106035",
+        "amenity": "school",
+        "name": "गोल्सिडेन सिद्धार्थ एकेडेमी",
+        "name:en": "Golden Siddhartha Academy",
+        "name:ne": "गोल्सिडेन सिद्धार्थ एकेडेमी"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.53262,
+          27.6143127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4465023091",
+      "properties": {
+        "@id": "node/4465023091",
+        "addr:hamlet": "Bhanjyang-4",
+        "addr:street": "Dhulikhel Sindhuli Bhittamod Highway",
+        "amenity": "school",
+        "name": "श्री कार्तारी माध्यमिक विद्यालय",
+        "name:en": "Shree Karthari Secondary School",
+        "name:ne": "श्री कार्तारी माध्यमिक विद्यालय",
+        "opening_hours": "Su-Fr-Sa 21:00-04:00",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5756086,
+          27.6012902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4469804590",
+      "properties": {
+        "@id": "node/4469804590",
+        "amenity": "school",
+        "email": "mic.som@ku.edu.np",
+        "name:en": "Department of Management Informatics and Communication",
+        "website": "https://web.ku.edu.np/domic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5379062,
+          27.6193915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4571626246",
+      "properties": {
+        "@id": "node/4571626246",
+        "addr:hamlet": "Eklekhet-5",
+        "amenity": "school",
+        "name": "श्री धनकाली प्रा. बि",
+        "name:en": "Shree Dhankali Pra. Vi",
+        "name:ne": "श्री धनकाली प्रा. बि",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5675283,
+          27.5685989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4595611790",
+      "properties": {
+        "@id": "node/4595611790",
+        "addr:housenumber": "12",
+        "addr:street": "KU road",
+        "amenity": "school",
+        "name": "फार्मेसी विभाग",
+        "name:en": "Department of Pharmacy",
+        "name:ne": "फार्मेसी विभाग"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5380309,
+          27.6189173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4595626489",
+      "properties": {
+        "@id": "node/4595626489",
+        "addr:street": "KU road",
+        "amenity": "school",
+        "name": "Biotechnology building"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5393685,
+          27.6192952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4639101589",
+      "properties": {
+        "@id": "node/4639101589",
+        "addr:street": "KU road",
+        "amenity": "school",
+        "name": "परीक्षा नियन्त्रकको कार्यालय",
+        "name:en": "Office of Examination Controller",
+        "name:ne": "परीक्षा नियन्त्रकको कार्यालय"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5389742,
+          27.6175071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4662962089",
+      "properties": {
+        "@id": "node/4662962089",
+        "addr:hamlet": "Kharka-3",
+        "addr:street": "B.P. Highway",
+        "amenity": "school",
+        "name:en": "Shree Hanuman Secondary School",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5889929,
+          27.593695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4803688223",
+      "properties": {
+        "@id": "node/4803688223",
+        "addr:hamlet": "Cholamath-6",
+        "amenity": "school",
+        "name": "श्री पञ्चकन्या प्राथमिक विद्यालय",
+        "name:en": "Shri panchakanya primary school",
+        "name:ne": "श्री पञ्चकन्या प्राथमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5493382,
+          27.6247764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4804962824",
+      "properties": {
+        "@id": "node/4804962824",
+        "addr:city": "Dhulikhel",
+        "addr:housenumber": "07",
+        "amenity": "school",
+        "name": "धुलिखेल हाई स्कूल",
+        "name:en": "Dhulikhel High School",
+        "name:ne": "धुलिखेल हाई स्कूल"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5577064,
+          27.6140274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4806919624",
+      "properties": {
+        "@id": "node/4806919624",
+        "amenity": "school",
+        "name": "हिमालय अन्तर्राष्ट्रिय बोर्डिंग स्कूल",
+        "name:en": "Himalayan international boarding school",
+        "name:ne": "हिमालय अन्तर्राष्ट्रिय बोर्डिंग स्कूल"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5480237,
+          27.6254463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4881216921",
+      "properties": {
+        "@id": "node/4881216921",
+        "addr:housenumber": "3",
+        "addr:postcode": "012",
+        "amenity": "school",
+        "name": "श्रीखण्डपुर हाई स्कूल",
+        "name:en": "shrikhadpur high school",
+        "name:ne": "श्रीखण्डपुर हाई स्कूल",
+        "opening_hours": "Su-Fr 09:00-16:00",
+        "operator": "government",
+        "phone": "011661312"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5353265,
+          27.6135426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002852347",
+      "properties": {
+        "@id": "node/5002852347",
+        "addr:hamlet": "Naya Gaun-8",
+        "amenity": "school",
+        "name": "Radha Krishna Pra Vi",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6263451,
+          27.6151038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002863299",
+      "properties": {
+        "@id": "node/5002863299",
+        "addr:hamlet": "Nayabasti-6",
+        "amenity": "school",
+        "name": "श्री कालिदेवी प्राथमिक विद्यालय",
+        "name:en": "Shri Kalidevi Primary School",
+        "name:ne": "श्री कालिदेवी प्राथमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5565303,
+          27.6274184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002876135",
+      "properties": {
+        "@id": "node/5002876135",
+        "addr:hamlet": "Kuttal-6",
+        "amenity": "school",
+        "name": "श्री मण्डली देवी प्राथमिक विद्यालय",
+        "name:en": "Shri Mandali Devi Primary School",
+        "name:ne": "श्री मण्डली देवी प्राथमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5481415,
+          27.6350964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002876696",
+      "properties": {
+        "@id": "node/5002876696",
+        "addr:hamlet": "Pakucha-1",
+        "amenity": "school",
+        "name": "श्री चक्रदेवी प्राथमिक विद्यालय",
+        "name:en": "Shri Chakradevi Primary School",
+        "name:ne": "श्री चक्रदेवी प्राथमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5677137,
+          27.6188752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002877114",
+      "properties": {
+        "@id": "node/5002877114",
+        "addr:hamlet": "Watole-2",
+        "amenity": "school",
+        "name": "श्री हरि सिद्धि निम्न माध्यमिक विद्यालय",
+        "name:en": "Shri Hari Siddhi Lower Secondary School",
+        "name:ne": "श्री हरि सिद्धि निम्न माध्यमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5535289,
+          27.6188852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002881389",
+      "properties": {
+        "@id": "node/5002881389",
+        "addr:hamlet": "Srikhandapur-8",
+        "amenity": "school",
+        "name": "श्री श्रीखण्डपुर प्राथमिक विद्यालय",
+        "name:en": "Shri Srikhandapur Primary School",
+        "name:ne": "श्री श्रीखण्डपुर प्राथमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5346566,
+          27.6160069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002894210",
+      "properties": {
+        "@id": "node/5002894210",
+        "addr:hamlet": "Bakhundole-7",
+        "amenity": "school",
+        "name": "श्री सेतीदेवी प्राथमिक विद्यालय",
+        "name:en": "Shree Setidevi Primary School",
+        "name:ne": "श्री सेतीदेवी प्राथमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5380783,
+          27.6221163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002899090",
+      "properties": {
+        "@id": "node/5002899090",
+        "addr:hamlet": "Thakle-1",
+        "amenity": "school",
+        "name": "श्री चायालदेवी प्राथमिक विद्यालय",
+        "name:en": "Shri Chayaldevi Primary School",
+        "name:ne": "श्री चायालदेवी प्राथमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5741078,
+          27.6262535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002899341",
+      "properties": {
+        "@id": "node/5002899341",
+        "addr:hamlet": "Addabazar-2",
+        "amenity": "school",
+        "name": "श्री बालमन्दिर निम्न माध्यमिक विद्यालय",
+        "name:en": "Shri Balmandir Lower Secondary School",
+        "name:ne": "श्री बालमन्दिर निम्न माध्यमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5611758,
+          27.6152573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002913411",
+      "properties": {
+        "@id": "node/5002913411",
+        "addr:hamlet": "Chhochhetole-5",
+        "amenity": "school",
+        "name": "श्री पूर्ण संजीवनी लङ्खानमाई उच्च माध्यमिक विद्यालय",
+        "name:en": "Shri Purna Sanjiwani Lankhanamai Higher Secondary School",
+        "name:ne": "श्री पूर्ण संजीवनी लङ्खानमाई उच्च माध्यमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.551725,
+          27.6174872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5002915207",
+      "properties": {
+        "@id": "node/5002915207",
+        "addr:hamlet": "Naya Gaun-6",
+        "amenity": "school",
+        "name": "ताशी छ्‍योलिङ् गोन्पा विद्यालय",
+        "name:en": "Tashi Chhyoiling Gonpa School",
+        "name:ne": "ताशी छ्‍योलिङ् गोन्पा विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5557945,
+          27.6213443
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5006638579",
+      "properties": {
+        "@id": "node/5006638579",
+        "addr:hamlet": "Fusrathumka-8",
+        "amenity": "school",
+        "name": "Bachala Devi Lower Secondary School",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5946484,
+          27.6050031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5006640747",
+      "properties": {
+        "@id": "node/5006640747",
+        "addr:hamlet": "Ranachhap-3",
+        "amenity": "school",
+        "name": "नव ज्योति प्राथमिक विद्यालय",
+        "name:en": "Nava Jyoti Primary School",
+        "name:ne": "नव ज्योति प्राथमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5616877,
+          27.602631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5006643950",
+      "properties": {
+        "@id": "node/5006643950",
+        "addr:hamlet": "Darimbote-5",
+        "amenity": "school",
+        "name": "Darimbot Bal Primary School",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5822506,
+          27.6049765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5006659572",
+      "properties": {
+        "@id": "node/5006659572",
+        "addr:hamlet": "Badalgaun-6",
+        "amenity": "school",
+        "name": "Saraswati Secondary School",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5819664,
+          27.6163075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5006664375",
+      "properties": {
+        "@id": "node/5006664375",
+        "addr:hamlet": "Phaskot-1",
+        "amenity": "school",
+        "name": "बाल चेतना प्राथमिक विद्यालय",
+        "name:en": "Bal Chetna Primary School",
+        "name:ne": "बाल चेतना प्राथमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5711869,
+          27.5926188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5006664540",
+      "properties": {
+        "@id": "node/5006664540",
+        "addr:hamlet": "Shikhartari-6",
+        "amenity": "school",
+        "name": "Binayak Bal Lower Secondary School",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5878946,
+          27.613753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5010987931",
+      "properties": {
+        "@id": "node/5010987931",
+        "addr:hamlet": "Thantithok-1",
+        "amenity": "school",
+        "name": "Mahankal Lower Secondary School",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.589962,
+          27.5842933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5010997667",
+      "properties": {
+        "@id": "node/5010997667",
+        "addr:hamlet": "Dabdagaun-5",
+        "amenity": "school",
+        "name": "Kali Devi Secondary School",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.605188,
+          27.5913336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5011016610",
+      "properties": {
+        "@id": "node/5011016610",
+        "addr:city": "Dhulikhel",
+        "addr:hamlet": "Thulitar-4",
+        "addr:housenumber": "11",
+        "amenity": "school",
+        "name": "Danfe Primary School",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6080574,
+          27.6112595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5013244804",
+      "properties": {
+        "@id": "node/5013244804",
+        "addr:hamlet": "Chisapani-1",
+        "amenity": "school",
+        "name": "श्री सेतीदेवी उच्च माध्यमिक विद्यालय",
+        "name:en": "Shree Setidevi Higher Secondary School",
+        "name:ne": "श्री सेतीदेवी उच्च माध्यमिक विद्यालय",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5675569,
+          27.6460465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5013331542",
+      "properties": {
+        "@id": "node/5013331542",
+        "addr:hamlet": "Piple-9",
+        "amenity": "school",
+        "name": "श्री शंखेश्वरी प्रा.वि",
+        "name:en": "Shree Shankheshwari Pra. Vi",
+        "name:ne": "श्री शंखेश्वरी प्रा.वि",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5761733,
+          27.5809547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5013335203",
+      "properties": {
+        "@id": "node/5013335203",
+        "addr:hamlet": "Ite-7",
+        "amenity": "school",
+        "name": "श्री गणेश कालिका नि मा वी",
+        "name:en": "Shree Ganesh Kalika Ni Ma Vi",
+        "name:ne": "श्री गणेश कालिका नि मा वी",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5587278,
+          27.5804648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5013335625",
+      "properties": {
+        "@id": "node/5013335625",
+        "addr:hamlet": "Patichaur-1",
+        "amenity": "school",
+        "name": "श्री शङ्केश्वर महालक्ष्मी मा. बि",
+        "name:en": "Shree Shankeshwar Mahalaxmi Ma. Vi",
+        "name:ne": "श्री शङ्केश्वर महालक्ष्मी मा. बि",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.569604,
+          27.576428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5013591700",
+      "properties": {
+        "@id": "node/5013591700",
+        "addr:city": "Sarada Batase",
+        "addr:hamlet": "Sarada Batase,Pipal Bot-5",
+        "amenity": "school",
+        "description": "It is a community funded school.",
+        "grades": "1-8",
+        "name": "श्री बाल ज्योति निम्न माध्यमिक अंग्रेजी विद्यालय",
+        "name:en": "Shree Bal Jyoti Lower Secondary English School",
+        "name:ne": "श्री बाल ज्योति निम्न माध्यमिक अंग्रेजी विद्यालय",
+        "operator": "Community school funded also by Government.",
+        "operator:type": "community",
+        "religion": "none"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5503878,
+          27.5961127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5013595347",
+      "properties": {
+        "@id": "node/5013595347",
+        "addr:hamlet": "Batase-1",
+        "amenity": "school",
+        "grades": "1-10",
+        "name": "श्री कालिका मा. बि",
+        "name:en": "Shree Kalika Ma. Vi.",
+        "name:ne": "श्री कालिका मा. बि",
+        "operator:type": "government",
+        "religion": "none"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5528906,
+          27.5876445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5227840224",
+      "properties": {
+        "@id": "node/5227840224",
+        "amenity": "school",
+        "name": "बाल मन्दिर बिधालय",
+        "name:en": "बाल मन्दिर बिधालय",
+        "name:ne": "बाल मन्दिर बिधालय"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5614079,
+          27.6153563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5227863624",
+      "properties": {
+        "@id": "node/5227863624",
+        "amenity": "kindergarten",
+        "name:en": "Dhulikhel aawasiya ma vi Dess Kindergarten"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5573036,
+          27.6143014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5240857221",
+      "properties": {
+        "@id": "node/5240857221",
+        "addr:postcode": "0110977",
+        "addr:street": "devstan",
+        "amenity": "college",
+        "name:en": "Sanjiwani clz",
+        "opening_hours": "Su-Fr 09:00-18:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5596706,
+          27.6156282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5439249836",
+      "properties": {
+        "@id": "node/5439249836",
+        "addr:street": "Dhulikhel Sindhuli Bhittamod Highway",
+        "amenity": "school",
+        "name": "बाल विकास विद्यालय",
+        "name:en": "Bal Vikash School",
+        "name:ne": "बाल विकास विद्यालय",
+        "opening_hours": "Su-Fr 08:00-18:00",
+        "phone": "9841581702"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5668557,
+          27.6009436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6802538986",
+      "properties": {
+        "@id": "node/6802538986",
+        "amenity": "college",
+        "check_date": "2025-01-08",
+        "name": "Block 10",
+        "name:en": "Chinese Building"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5381273,
+          27.6198682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9577147217",
+      "properties": {
+        "@id": "node/9577147217",
+        "amenity": "college",
+        "name:en": "ONRC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5397329,
+          27.6183349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10229715394",
+      "properties": {
+        "@id": "node/10229715394",
+        "addr:street": "Gosaithan",
+        "amenity": "school",
+        "email": "nsgurukul@gmail.com",
+        "name": "श्री नैमिशरण्य संस्कृत गुरुकुलम",
+        "name:en": "Shree Naimisharanya Sanskrit Gurukulam",
+        "name:ne": "श्री नैमिशरण्य संस्कृत गुरुकुलम",
+        "phone": "011-491466"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5429011,
+          27.630332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10895990235",
+      "properties": {
+        "@id": "node/10895990235",
+        "amenity": "school",
+        "name": "Namo Buddha Secondary School"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5573457,
+          27.5798454
+        ]
+      }
+    }
+  ]
+}
