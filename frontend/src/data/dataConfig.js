@@ -1,4 +1,5 @@
-export const API_BASE_URL = "http://localhost:8000";
+export const API_BASE_URL =
+  import.meta.env.VITE_API_URL || "https://dhulikhel-servicemap-api.onrender.com";
 
 export const DHULIKHEL_CENTER = [27.6189, 85.5529];
 export const TOTAL_WARDS = 12;
